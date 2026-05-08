@@ -1,0 +1,14 @@
+E:\PBO\SistemTokoPBO\SistemTokoPBO\bin\Debug\net10.0\SistemTokoPBO.exe
+E:\PBO\SistemTokoPBO\SistemTokoPBO\bin\Debug\net10.0\SistemTokoPBO.deps.json
+E:\PBO\SistemTokoPBO\SistemTokoPBO\bin\Debug\net10.0\SistemTokoPBO.runtimeconfig.json
+E:\PBO\SistemTokoPBO\SistemTokoPBO\bin\Debug\net10.0\SistemTokoPBO.dll
+E:\PBO\SistemTokoPBO\SistemTokoPBO\bin\Debug\net10.0\SistemTokoPBO.pdb
+E:\PBO\SistemTokoPBO\SistemTokoPBO\obj\Debug\net10.0\SistemTokoPBO.GeneratedMSBuildEditorConfig.editorconfig
+E:\PBO\SistemTokoPBO\SistemTokoPBO\obj\Debug\net10.0\SistemTokoPBO.AssemblyInfoInputs.cache
+E:\PBO\SistemTokoPBO\SistemTokoPBO\obj\Debug\net10.0\SistemTokoPBO.AssemblyInfo.cs
+E:\PBO\SistemTokoPBO\SistemTokoPBO\obj\Debug\net10.0\SistemTokoPBO.csproj.CoreCompileInputs.cache
+E:\PBO\SistemTokoPBO\SistemTokoPBO\obj\Debug\net10.0\SistemTokoPBO.dll
+E:\PBO\SistemTokoPBO\SistemTokoPBO\obj\Debug\net10.0\refint\SistemTokoPBO.dll
+E:\PBO\SistemTokoPBO\SistemTokoPBO\obj\Debug\net10.0\SistemTokoPBO.pdb
+E:\PBO\SistemTokoPBO\SistemTokoPBO\obj\Debug\net10.0\SistemTokoPBO.genruntimeconfig.cache
+E:\PBO\SistemTokoPBO\SistemTokoPBO\obj\Debug\net10.0\ref\SistemTokoPBO.dll
